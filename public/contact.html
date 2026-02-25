@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us — Start Your AI Transformation | Flexamind</title>
+    <meta name="description"
+        content="Get in touch with Flexamind. Book a free discovery call to learn how AI workflow automation can save your business time and money.">
+    <link rel="stylesheet" href="/css/styles.css">
+    <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%23D42B2B'/><text x='50%25' y='53%25' dominant-baseline='middle' text-anchor='middle' fill='white' font-family='Arial' font-weight='800' font-size='18'>F</text></svg>">
+</head>
+
+<body>
+    <header class="header" id="header">
+        <div class="container">
+            <a href="/" class="logo">
+                <div class="logo-icon">F</div>Flexamind
+            </a>
+            <nav class="nav" id="nav">
+                <a href="/">Home</a>
+                <a href="/about.html">About</a>
+                <a href="/services.html">Services</a>
+                <a href="/case-studies.html">Case Studies</a>
+                <a href="/contact.html" class="nav-cta active"><span class="btn btn-primary">Get in Touch</span></a>
+            </nav>
+            <button class="hamburger" id="hamburger"
+                aria-label="Toggle menu"><span></span><span></span><span></span></button>
+        </div>
+    </header>
+
+    <section class="page-hero">
+        <div class="hero-bg">
+            <div class="orb orb-1"></div>
+            <div class="orb orb-2"></div>
+        </div>
+        <div class="container" style="position:relative;z-index:2;">
+            <h1>Get in <span class="text-gradient">Touch</span></h1>
+            <p>Ready to explore what AI can do for your business? We'd love to hear from you.</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="reveal-left">
+                    <h2 style="margin-bottom:var(--space-2);">Send Us a Message</h2>
+                    <p style="margin-bottom:var(--space-8);">Fill out the form below and we'll get back to you within 24
+                        hours.</p>
+                    <form id="contactForm" onsubmit="return handleSubmit(event)">
+                        <div class="grid grid-2">
+                            <div class="form-group">
+                                <label class="form-label" for="firstName">First Name *</label>
+                                <input class="form-input" type="text" id="firstName" name="firstName" required
+                                    placeholder="John">
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label" for="lastName">Last Name *</label>
+                                <input class="form-input" type="text" id="lastName" name="lastName" required
+                                    placeholder="Smith">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="email">Work Email *</label>
+                            <input class="form-input" type="email" id="email" name="email" required
+                                placeholder="john@company.com">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="company">Company Name</label>
+                            <input class="form-input" type="text" id="company" name="company" placeholder="Acme Inc.">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="service">Service of Interest</label>
+                            <select class="form-input" id="service" name="service">
+                                <option value="">Select a service...</option>
+                                <option value="automation">Workflow Automation</option>
+                                <option value="chatbot">AI Chatbots &amp; Assistants</option>
+                                <option value="analytics">Data Analytics</option>
+                                <option value="documents">Document Processing</option>
+                                <option value="integrations">Custom Integrations</option>
+                                <option value="consulting">AI Strategy Consulting</option>
+                                <option value="other">Not sure yet</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="message">Tell Us About Your Project *</label>
+                            <textarea class="form-textarea" id="message" name="message" required
+                                placeholder="Describe the workflows you'd like to automate or the challenges you're facing..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-lg" style="width:100%;justify-content:center;">
+                            Send Message <span class="btn-arrow">→</span>
+                        </button>
+                    </form>
+                    <div id="formSuccess"
+                        style="display:none;text-align:center;padding:var(--space-10);background:var(--primary-glow);border-radius:var(--radius-xl);margin-top:var(--space-6);">
+                        <div style="font-size:48px;margin-bottom:var(--space-4);">✅</div>
+                        <h3>Thank You!</h3>
+                        <p>We've received your message and will get back to you within 24 hours.</p>
+                    </div>
+                </div>
+                <div class="reveal-right">
+                    <div class="contact-info-card">
+                        <h3 style="margin-bottom:var(--space-8);">Other Ways to Reach Us</h3>
+                        <div class="contact-info-item">
+                            <div class="contact-info-icon">📧</div>
+                            <div>
+                                <h4>Email</h4>
+                                <p><a href="mailto:hello@flexamind.com"
+                                        style="color:var(--primary);">hello@flexamind.com</a></p>
+                            </div>
+                        </div>
+                        <div class="contact-info-item">
+                            <div class="contact-info-icon">📞</div>
+                            <div>
+                                <h4>Phone</h4>
+                                <p><a href="tel:+15551234567" style="color:var(--primary);">(555) 123-4567</a></p>
+                            </div>
+                        </div>
+                        <div class="contact-info-item">
+                            <div class="contact-info-icon">📍</div>
+                            <div>
+                                <h4>Location</h4>
+                                <p>Austin, TX — Serving clients nationwide</p>
+                            </div>
+                        </div>
+                        <div class="contact-info-item" style="margin-bottom:0;">
+                            <div class="contact-info-icon">🕐</div>
+                            <div>
+                                <h4>Business Hours</h4>
+                                <p>Monday – Friday, 9 AM – 6 PM CST</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="contact-info-card"
+                        style="margin-top:var(--space-6);background:var(--dark-gradient);border-color:transparent;">
+                        <h3 style="color:var(--white);margin-bottom:var(--space-3);">Free Discovery Call</h3>
+                        <p style="color:var(--gray-400);font-size:var(--text-sm);">Not sure if AI is right for your
+                            business? Book a free 30-minute discovery call. No pressure, no sales pitch — just honest
+                            advice about where AI can help.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section section-light">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="overline">FAQ</span>
+                <h2>Frequently Asked Questions</h2>
+            </div>
+            <div class="faq-list reveal">
+                <div class="faq-item">
+                    <button class="faq-question">How long does a typical project take? <span
+                            class="faq-icon">+</span></button>
+                    <div class="faq-answer">
+                        <p>Most projects take 4 to 12 weeks from kickoff to deployment, depending on complexity. Simple
+                            automations can launch in as few as 2 weeks, while larger integrations may take 3 months or
+                            more.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">Do I need a technical team to work with you? <span
+                            class="faq-icon">+</span></button>
+                    <div class="faq-answer">
+                        <p>Not at all. We work with non-technical business owners every day. We handle the technology so
+                            you can focus on running your business. All you need to provide is domain expertise about
+                            your workflows.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">What industries do you work with? <span
+                            class="faq-icon">+</span></button>
+                    <div class="faq-answer">
+                        <p>We serve a wide range of industries including healthcare, logistics, retail, construction,
+                            professional services, manufacturing, and more. If your business has repetitive processes,
+                            we can automate them.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">How is pricing structured? <span class="faq-icon">+</span></button>
+                    <div class="faq-answer">
+                        <p>We offer project-based pricing starting at $5K for simple automations, with growth packages
+                            starting at $15K. Enterprise engagements are custom-quoted. Every project includes a
+                            discovery phase where we scope and price transparently.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">Is my data secure? <span class="faq-icon">+</span></button>
+                    <div class="faq-answer">
+                        <p>Absolutely. We follow enterprise-grade security practices, including encryption at rest and
+                            in transit, role-based access control, and compliance with industry standards like HIPAA and
+                            SOC 2 where applicable.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="/" class="logo" style="color:var(--white);">
+                        <div class="logo-icon">F</div>Flexamind
+                    </a>
+                    <p>We help small and mid-sized businesses adopt AI-powered workflows that save time, reduce costs,
+                        and drive sustainable growth.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Company</h4><a href="/about.html">About Us</a><a href="/services.html">Services</a><a
+                        href="/case-studies.html">Case Studies</a><a href="/contact.html">Contact</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Services</h4><a href="/services.html">Workflow Automation</a><a href="/services.html">AI
+                        Chatbots</a><a href="/services.html">Data Analytics</a><a href="/services.html">Consulting</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Connect</h4><a href="mailto:hello@flexamind.com">hello@flexamind.com</a><a
+                        href="tel:+15551234567">(555) 123-4567</a><a href="#">LinkedIn</a><a href="#">Twitter</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>&copy; 2026 Flexamind. All rights reserved.</span>
+                <div class="footer-social"><a href="#" aria-label="LinkedIn">in</a><a href="#"
+                        aria-label="Twitter">𝕏</a><a href="#" aria-label="GitHub">GH</a></div>
+            </div>
+        </div>
+    </footer>
+    <script src="/js/animations.js"></script>
+    <script>
+        function handleSubmit(e) {
+            e.preventDefault();
+            document.getElementById('contactForm').style.display = 'none';
+            document.getElementById('formSuccess').style.display = 'block';
+            return false;
+        }
+    </script>
+</body>
+
+</html>
